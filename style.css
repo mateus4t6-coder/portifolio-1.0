@@ -97,7 +97,7 @@
 
     .info h1 {
       margin: 0;
-      font-size: 28px;
+      font-size: 70px;
     }
 
     .info p {
@@ -118,8 +118,10 @@
     .descricao {
       max-width: 700px;
       margin-top: 10px;
-      font-size: 14px;
+      font-size: 20px;
       line-height: 1.5;
+      background-color: rgba(0, 0, 0, 0.281);
+      text-align: center;
     }
 
     h2 {
@@ -142,10 +144,11 @@
       background: rgba(28, 1, 56, 0.85);
       padding: 20px;
       border-radius: 12px;
+      
     }
 
     .card img {
-      width: 120px;
+      width: 130px;
       border-radius: 8px;
     }
 
@@ -184,9 +187,8 @@
 #habilidade1{
 display: grid;
 grid-template-columns: repeat(3, 1fr);
-gap: 90px;
+gap: 40px;
 width: 100%;
-max-width: 1600px;
 margin: 0 auto;
 text-align: center;
 
@@ -194,10 +196,13 @@ text-align: center;
 
 .box{
   background-color: #071f3f;
-  width: 500px;
  border-radius: 15px;
  padding: -50px;
  height: 200px;
- width: 400px;
+ width: 350px;
+ margin-left: 30px;
+}
+#text{
+  font-size: 16px;
 }
 
